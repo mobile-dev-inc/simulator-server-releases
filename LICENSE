@@ -1,0 +1,44 @@
+Simulator Server Binary License
+================================
+
+Copyright (c) mobile.dev, Inc. All rights reserved.
+
+The simulator-server binaries distributed in this repository ("the Software")
+are licensed for use ONLY within the context of official Maestro CLI and
+Maestro Studio releases published by mobile.dev, Inc.
+
+Permitted Use
+-------------
+You may run, execute, and distribute the Software solely as an integrated
+component of:
+
+  1. Official Maestro CLI releases, and
+  2. Official Maestro Studio releases,
+
+each as published and distributed by mobile.dev, Inc.
+
+Prohibited Use
+--------------
+Without prior written permission from mobile.dev, Inc., you MAY NOT:
+
+  1. Run or execute the Software within, or as part of, any tool, product,
+     service, or distribution other than the official Maestro CLI and
+     Maestro Studio releases.
+
+  2. Use, invoke, embed, bundle, or otherwise incorporate the Software into
+     any third-party tool, or into any tool that wraps, re-exposes, proxies,
+     or otherwise builds upon Maestro functionality.
+
+  3. Redistribute the Software as a standalone component or as part of any
+     derivative work not authorized above.
+
+No Warranty
+-----------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For licensing inquiries, contact mobile.dev, Inc.
